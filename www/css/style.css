@@ -1,0 +1,364 @@
+body {
+    background: linear-gradient(135deg, MediumSpringGreen, orange);
+    background-color: #7cfc00;
+    color: navy;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    text-align: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Segoe UI', 'Arial Black', sans-serif;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+h1 {
+    font-size: 2.2em;
+    color: #000080;
+    border-bottom: 3px solid navy;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.6em;
+    color: #0000cd;
+    margin-top: 30px;
+}
+
+h3 {
+    font-size: 1.3em;
+    color: #191970;
+}
+
+.div-dark {
+    background-color: rgba(0,0,128,0.2);
+    color: #00008b;
+    font-family: 'Courier New', monospace;
+    font-size: 1rem;
+    padding: 15px;
+    border-radius: 15px;
+    margin: 15px 0;
+}
+
+.div-light {
+    background-color: rgba(255,255,255,0.3);
+    color: #0000cd;
+    font-family: 'Georgia', serif;
+    font-size: 1.05rem;
+    padding: 15px;
+    border-radius: 15px;
+    margin: 15px 0;
+    font-style: italic;
+}
+
+button, .button {
+    display: block;
+    margin: 15px auto;
+    padding: 14px 28px;
+    min-width: 200px;
+    min-height: 55px;
+    background-color: navy;
+    color: white;
+    border: none;
+    border-radius: 35px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+button:hover, .button:hover {
+    background-color: #0000cd;
+    transform: scale(1.02);
+}
+
+button:active, .button:active {
+    transform: scale(0.98);
+}
+
+#mainTitle {
+    color: #000066;
+    font-size: 2.5em;
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+    background: rgba(255,255,255,0.2);
+    padding: 10px 20px;
+    border-radius: 50px;
+    display: inline-block;
+}
+
+#nirvanaLogo {
+    border: 8px solid gold;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    border-radius: 30px;
+    transition: transform 0.5s;
+}
+
+#nirvanaLogo:hover {
+    transform: rotate(3deg) scale(1.02);
+}
+
+#surveyLink {
+    background: linear-gradient(90deg, darkblue, midnightblue);
+    font-size: 20px;
+    padding: 15px 35px;
+}
+
+#daveTitle {
+    color: #00008b;
+    border-bottom: 4px solid orange;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+#davePhoto {
+    border: 8px solid #ff8c00;
+    border-radius: 50%;
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    transition: all 0.4s;
+}
+
+#davePhoto:hover {
+    transform: scale(1.08);
+    border-color: darkorange;
+}
+
+#daveButton {
+    background-color: #00008b;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+#kristTitle {
+    color: #000066;
+    background: rgba(255,255,255,0.3);
+    padding: 10px 20px;
+    border-radius: 40px;
+    display: inline-block;
+}
+
+#kristPhoto {
+    border: 8px solid #ff6347;
+    border-radius: 30px 5px 30px 5px;
+    transition: all 0.4s;
+}
+
+#kristPhoto:hover {
+    transform: rotate(3deg) scale(1.05);
+}
+
+#kristButton {
+    background: linear-gradient(90deg, navy, #0000cd);
+    border-radius: 30px 5px 30px 5px;
+}
+
+#surveyTitle {
+    color: #000080;
+    font-size: 2em;
+}
+
+#songInput, #dateInput, #colorInput {
+    transition: all 0.3s;
+}
+
+#songInput:focus, #dateInput:focus {
+    transform: scale(1.02);
+    box-shadow: 0 0 10px navy;
+}
+
+#surveyBackButton {
+    background: linear-gradient(90deg, navy, darkblue);
+}
+
+.section {
+    margin-bottom: 15px;
+    padding: 15px;
+    border-bottom: 2px solid navy;
+}
+
+.image-button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 0;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    display: block;
+    margin: 0 auto;
+}
+
+.image-button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+.image-button:active {
+    transform: scale(0.98);
+}
+
+.image-button img {
+    border: 5px solid navy;
+    border-radius: 15px;
+    display: block;
+    margin: 0 auto;
+}
+
+.main-image {
+    display: block;
+    margin: 20px auto;
+    border: 5px solid navy;
+    border-radius: 10px;
+}
+
+.center-text {
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    line-height: 1.5;
+}
+
+.card-group {
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.survey-section {
+    background: rgba(255,255,255,0.2);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.radio-group, .input-group {
+    margin: 15px 0;
+    text-align: left;
+    display: inline-block;
+    width: 100%;
+}
+
+.radio-group label {
+    display: inline-block;
+    margin-right: 20px;
+    font-weight: normal;
+}
+
+.input-group input {
+    width: 90%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid navy;
+    font-size: 1rem;
+}
+
+.input-group label {
+    font-weight: bold;
+    display: block;
+    text-align: left;
+}
+
+.source-link {
+    margin-top: 30px;
+    font-size: 0.9rem;
+}
+
+.source-link a {
+    color: navy;
+    font-weight: bold;
+}
+
+.transform-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin: 30px 0;
+    padding: 20px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 20px;
+}
+
+.transform-item {
+    text-align: center;
+    width: 140px;
+}
+
+.transform-item p {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.rotate-img {
+    transform: rotate(15deg);
+    display: block;
+    margin: 0 auto;
+    border-radius: 15px;
+    border: 3px solid navy;
+}
+
+.shrink-img {
+    transform: scale(0.85);
+    display: block;
+    margin: 0 auto;
+    border-radius: 15px;
+    border: 3px solid navy;
+}
+
+.stretch-img {
+    transform: scaleX(1.2) scaleY(0.9);
+    display: block;
+    margin: 0 auto;
+    border-radius: 15px;
+    border: 3px solid navy;
+}
+
+.shift-img {
+    transform: translate(10px, -10px);
+    display: block;
+    margin: 0 auto;
+    border-radius: 15px;
+    border: 3px solid navy;
+}
+
+.shape-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0;
+    padding: 30px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 20px;
+}
+
+.animated-shape {
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, navy, #4169e1);
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+    animation: pulseRotate 2s infinite ease-in-out;
+    box-shadow: 0 0 20px rgba(0,0,255,0.5);
+}
+
+@keyframes pulseRotate {
+    0% {
+        transform: scale(1) rotate(0deg);
+        background: linear-gradient(135deg, navy, #4169e1);
+    }
+    50% {
+        transform: scale(1.2) rotate(180deg);
+        background: linear-gradient(135deg, orange, #ff8c00);
+    }
+    100% {
+        transform: scale(1) rotate(360deg);
+        background: linear-gradient(135deg, navy, #4169e1);
+    }
+}

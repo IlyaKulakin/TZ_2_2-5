@@ -1,0 +1,85 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta http-equiv="Content-Security-Policy" content="default-src * data: gap: content: https://ssl.gstatic.com; style-src * 'unsafe-inline'; script-src * 'unsafe-inline' 'unsafe-eval'">
+    <script src="cordova.js"></script>
+    <script src="components/loader.js"></script>
+    <link rel="stylesheet" href="components/loader.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+    <h1 id="surveyTitle">Опросник: Легенда о Nirvana</h1>
+    <h2>Проверь свои знания о группе</h2>
+
+    <div class="survey-section">
+        <div class="radio-group">
+            <p><strong>Ваш любимый участник Nirvana:</strong></p>
+            <label>
+                <input type="radio" name="favorite" value="kurt" onclick="alert('Курт Кобейн – голос поколения')"> Курт Кобейн
+            </label>
+            <label>
+                <input type="radio" name="favorite" value="dave" onclick="alert('Дэйв Грол – сердце Foo Fighters')"> Дэйв Грол
+            </label>
+            <label>
+                <input type="radio" name="favorite" value="krist" onclick="alert('Крист Новоселич – бас-фундамент')"> Крист Новоселич
+            </label>
+        </div>
+
+        <h3>Расскажите о себе</h3>
+        
+        <div class="input-group">
+            <label>Ваша любимая песня "Нирваны":</label>
+            <input id="songInput" type="text" placeholder="например, Come As You Are">
+        </div>
+
+        <div class="input-group">
+            <label>Когда вы впервые услышали Nirvana? (дата):</label>
+            <input id="dateInput" type="date">
+        </div>
+
+        <div class="input-group">
+            <label>Ваш «гранж-цвет»:</label>
+            <input id="colorInput" type="color" value="#556b2f" style="height: 60px;">
+        </div>
+
+        <div class="source-link">
+            Дополнительная информация про группу: 
+            <a href="https://radioiskatel.ru/pubs/gruppa-nirvana-kurt-kobejn-i-golos-pokoleniya-nasledie-odnoj-iz-samyx-korotkix-no-yarkix-istorij-roka/" target="_blank">
+                Радио Искатель: Группа Nirvana, Курт Кобейн и "голос поколения"
+            </a>
+        </div>
+    </div>
+
+    <h3> Наведите курсор на картинки, чтобы увидеть трансформации</h3>
+    <div class="transform-gallery">
+        <div class="transform-item">
+            <img src="www/images/grohl.jpg" alt="Поворот" width="100" class="rotate-img">
+            <p> Поворот</p>
+        </div>
+        <div class="transform-item">
+            <img src="www/images/novoselich.jpg" alt="Сжатие" width="100" class="shrink-img">
+            <p> Сжатие</p>
+        </div>
+        <div class="transform-item">
+            <img src="www/images/oldgrohl.jpg" alt="Растягивание" width="100" class="stretch-img">
+            <p> Растягивание</p>
+        </div>
+        <div class="transform-item">
+            <img src="www/images/oldnovoselich.webp" alt="Смещение" width="100" class="shift-img">
+            <p> Смещение</p>
+        </div>
+    </div>
+
+    <h3> CSS-фигура с анимацией</h3>
+    <div class="shape-container">
+        <div class="animated-shape"></div>
+    </div>
+
+    <button id="surveyBackButton" class="button" onclick="location.href='index.html'">
+        Наследие "Нирваны"
+    </button>
+</body>
+</html>
